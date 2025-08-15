@@ -1,0 +1,49 @@
+# Exclude images directory from build context (will be mounted as volume)
+images/
+images_test/
+
+# Exclude embeddings and models (will be mounted as volumes)
+embeddings/
+models/
+
+# Exclude large files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+
+# Exclude Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Exclude virtual environments
+.venv/
+venv/
+env/
+
+# Exclude git
+.git/
+.gitignore
+
+# Exclude IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Exclude logs
+*.log
+
+# Exclude temporary files
+*.tmp
+*.temp
+
+# Exclude OS files
+.DS_Store
+Thumbs.db
